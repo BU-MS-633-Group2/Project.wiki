@@ -1,1 +1,1 @@
-[Scope Statement](https://docs.google.com/document/d/1R6ONf2NAwX22tjShqa6fHlGa_FKODZicVWPFBH4Efek/edit#heading=h.i3mc1s5g5h3y)
+[Scope Statement](https://docs.google.com/document/d/1R6ONf2NAwX22tjShqa6fHlGa_FKODZicVWPFBH4Efek/edit#heading=h.26ow7xiup4o8)
